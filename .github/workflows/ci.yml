@@ -1,0 +1,100 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Syntax check all Python scripts
+        run: |
+          python -m py_compile \
+            examples/*.py \
+            tests/*.py \
+            scripts/v2/*.py \
+            scripts/v3/*.py
+
+      - name: Syntax check shell launcher
+        run: bash -n deploy/start_llama_server.sh
+
+      - name: Check CLI help entry point
+        run: python examples/infer_openai_compatible.py --help > /dev/null
+
+      - name: Run reward_v3 unit tests
+        run: python scripts/v3/test_reward_v3.py
+
+      - name: Run inference repair & schema unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate JSON/IPYNB, relative Markdown links, and file sizes
+        run: |
+          python - <<'EOF'
+          import json
+          import pathlib
+          import re
+          import sys
+
+          root = pathlib.Path(".")
+          errors = []
+
+          # 1. JSON & IPYNB syntax
+          for f in root.rglob("*"):
+              if ".git" in f.parts or not f.is_file():
+                  continue
+              if f.suffix in (".json", ".ipynb"):
+                  try:
+                      json.loads(f.read_text(encoding="utf-8-sig"))
+                  except Exception as exc:
+                      errors.append(f"Invalid JSON {f}: {exc}")
+              # 2. Prevent accidental large binaries (>10 MB) in git tree
+              size_mb = f.stat().st_size / (1024 * 1024)
+              if size_mb > 10:
+                  errors.append(f"File exceeds 10 MB ({size_mb:.2f} MB): {f}")
+
+          # 3. Relative Markdown links & images
+          link_re = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
+          for md in root.rglob("*.md"):
+              if ".git" in md.parts:
+                  continue
+              # Strip fenced code blocks to avoid false positives inside examples
+              text = re.sub(r"```[\s\S]*?```", "", md.read_text(encoding="utf-8"))
+              for raw in link_re.findall(text):
+                  target = raw.strip().split()[0].strip("<>")
+                  if (
+                      not target
+                      or target.startswith("#")
+                      or re.match(r"^(https?|mailto|file):", target)
+                  ):
+                      continue
+                  path_part = target.split("#", 1)[0]
+                  if not path_part:
+                      continue
+                  resolved = (md.parent / path_part).resolve()
+                  if not resolved.exists():
+                      errors.append(f"Broken link in {md}: {target}")
+
+          if errors:
+              print("CI validation failed:")
+              for e in errors:
+                  print("  -", e)
+              sys.exit(1)
+
+          print("All JSON/IPYNB, file sizes, and Markdown relative links OK.")
+          EOF

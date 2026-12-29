@@ -1,0 +1,55 @@
+name: 解析坏例提交 / Badcase Report
+description: 提交脱敏后的试卷解析错误样例，帮助改进后续版本
+title: "[Badcase] "
+labels: ["badcase"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **合规提醒**：请勿提交包含个人信息、版权受限真题全文或未授权资料的原始 PDF/截图。请使用**脱敏后的最小合成文本片段**复现问题。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 错误类型
+      options:
+        - 题首/题尾答案错位或漏抽
+        - 选项解析错位（inline/vertical）
+        - 综合大题（composite）子问拆错
+        - 代码题（coding）缩进丢失
+        - 高密度 LaTeX / 非法 JSON / 截断
+        - 无答案题编造答案（幻觉）
+        - 非试题误报（未输出 []）
+        - 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: 使用的量化格式
+      options:
+        - Q8_0 GGUF（推荐）
+        - Q4_K_M GGUF
+        - bf16 model.safetensors
+    validations:
+      required: true
+  - type: textarea
+    id: input_text
+    attributes:
+      label: 脱敏输入文本（最小复现片段）
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: actual_output
+    attributes:
+      label: 模型实际输出
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: expected_output
+    attributes:
+      label: 期望输出（JSON 或 []）
+      render: json
+    validations:
+      required: false

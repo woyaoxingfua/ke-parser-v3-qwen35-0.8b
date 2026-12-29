@@ -1,0 +1,33 @@
+name: Bug 反馈 / Bug Report
+description: 报告脚本、文档、部署启动或 JSON 容错解析中的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰描述实际行为与期望行为。
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤
+      description: 请附上命令、参数或最小复现片段。
+      placeholder: |
+        1. 启动命令 ...
+        2. 调用命令 ...
+        3. 报错信息 ...
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: 运行环境
+      placeholder: |
+        - OS: Windows 11 / Ubuntu 24.04 / macOS
+        - Python: 3.11
+        - Runtime: llama.cpp b13741 / Ollama / Transformers
+        - Model: Q8_0 / Q4_K_M / bf16
+        - GPU/CPU:
