@@ -1,0 +1,312 @@
+{
+ "summary": {
+  "pages": 30,
+  "count_mae": 3.433,
+  "exact_count_rate": 0.3,
+  "json_valid_rate": 0.6,
+  "sec_per_page": 57.5,
+  "total_sec": 1728.37
+ },
+ "details": [
+  {
+   "page_id": "b5-source-2763e88fa133-p03",
+   "subject": "geography",
+   "gold_q": 4,
+   "pred_q": 0,
+   "abs_err": 4,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 105.16
+  },
+  {
+   "page_id": "b2-b72333f4b78d-p04",
+   "subject": "math",
+   "gold_q": 3,
+   "pred_q": 0,
+   "abs_err": 3,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 33.86
+  },
+  {
+   "page_id": "b2-6d9efaad0e5e-p06",
+   "subject": "physics",
+   "gold_q": 1,
+   "pred_q": 4,
+   "abs_err": 3,
+   "exact_count": 0,
+   "json_ok": true,
+   "sec": 13.44
+  },
+  {
+   "page_id": "b4-source-bf1d39b5f090-p02",
+   "subject": "english",
+   "gold_q": 11,
+   "pred_q": 11,
+   "abs_err": 0,
+   "exact_count": 1,
+   "json_ok": true,
+   "sec": 24.0
+  },
+  {
+   "page_id": "b2-cbefdf713429-p02",
+   "subject": "chinese",
+   "gold_q": 2,
+   "pred_q": 0,
+   "abs_err": 2,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 104.94
+  },
+  {
+   "page_id": "b4-source-91bb4dcb1989-p02",
+   "subject": "geography",
+   "gold_q": 3,
+   "pred_q": 0,
+   "abs_err": 3,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 105.55
+  },
+  {
+   "page_id": "b4-source-7163a20cd8a9-p10",
+   "subject": "chemistry",
+   "gold_q": 1,
+   "pred_q": 0,
+   "abs_err": 1,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 104.63
+  },
+  {
+   "page_id": "b4-source-b928ad686bc5-p04",
+   "subject": "geography",
+   "gold_q": 3,
+   "pred_q": 3,
+   "abs_err": 0,
+   "exact_count": 1,
+   "json_ok": true,
+   "sec": 6.86
+  },
+  {
+   "page_id": "b3-22228d77166b-p02",
+   "subject": "physics",
+   "gold_q": 7,
+   "pred_q": 20,
+   "abs_err": 13,
+   "exact_count": 0,
+   "json_ok": true,
+   "sec": 105.03
+  },
+  {
+   "page_id": "b5-source-7b2a18ab4a08-p03",
+   "subject": "history",
+   "gold_q": 4,
+   "pred_q": 0,
+   "abs_err": 4,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 104.9
+  },
+  {
+   "page_id": "b4-source-44dffd4dc9ba-p04",
+   "subject": "chemistry",
+   "gold_q": 3,
+   "pred_q": 3,
+   "abs_err": 0,
+   "exact_count": 1,
+   "json_ok": true,
+   "sec": 6.93
+  },
+  {
+   "page_id": "b4-source-9875f99b946f-p04",
+   "subject": "politics",
+   "gold_q": 4,
+   "pred_q": 24,
+   "abs_err": 20,
+   "exact_count": 0,
+   "json_ok": true,
+   "sec": 99.85
+  },
+  {
+   "page_id": "b5-source-51b15f02745d-p02",
+   "subject": "history",
+   "gold_q": 8,
+   "pred_q": 0,
+   "abs_err": 8,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 105.05
+  },
+  {
+   "page_id": "b4-source-d8b5aefe9be2-p06",
+   "subject": "politics",
+   "gold_q": 3,
+   "pred_q": 9,
+   "abs_err": 6,
+   "exact_count": 0,
+   "json_ok": true,
+   "sec": 26.54
+  },
+  {
+   "page_id": "b4-source-bf1d39b5f090-p08",
+   "subject": "english",
+   "gold_q": 1,
+   "pred_q": 15,
+   "abs_err": 14,
+   "exact_count": 0,
+   "json_ok": true,
+   "sec": 55.34
+  },
+  {
+   "page_id": "b4-source-91bb4dcb1989-p03",
+   "subject": "geography",
+   "gold_q": 3,
+   "pred_q": 0,
+   "abs_err": 3,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 105.22
+  },
+  {
+   "page_id": "b4-source-54d29318344d-p02",
+   "subject": "chinese",
+   "gold_q": 3,
+   "pred_q": 0,
+   "abs_err": 3,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 105.16
+  },
+  {
+   "page_id": "b5-source-7b2a18ab4a08-p01",
+   "subject": "history",
+   "gold_q": 2,
+   "pred_q": 0,
+   "abs_err": 2,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 105.51
+  },
+  {
+   "page_id": "b4-source-b928ad686bc5-p05",
+   "subject": "geography",
+   "gold_q": 2,
+   "pred_q": 5,
+   "abs_err": 3,
+   "exact_count": 0,
+   "json_ok": true,
+   "sec": 13.31
+  },
+  {
+   "page_id": "b2-2fa3f217e872-p02",
+   "subject": "physics",
+   "gold_q": 6,
+   "pred_q": 4,
+   "abs_err": 2,
+   "exact_count": 0,
+   "json_ok": true,
+   "sec": 14.81
+  },
+  {
+   "page_id": "b4-source-808177e27eee-p02",
+   "subject": "history",
+   "gold_q": 5,
+   "pred_q": 5,
+   "abs_err": 0,
+   "exact_count": 1,
+   "json_ok": true,
+   "sec": 31.78
+  },
+  {
+   "page_id": "b4-source-808177e27eee-p07",
+   "subject": "history",
+   "gold_q": 2,
+   "pred_q": 1,
+   "abs_err": 1,
+   "exact_count": 0,
+   "json_ok": true,
+   "sec": 28.51
+  },
+  {
+   "page_id": "b4-source-60dc610f29f8-p05",
+   "subject": "history",
+   "gold_q": 2,
+   "pred_q": 0,
+   "abs_err": 2,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 105.23
+  },
+  {
+   "page_id": "b4-source-2cd0ff7c2d65-p04",
+   "subject": "history",
+   "gold_q": 5,
+   "pred_q": 5,
+   "abs_err": 0,
+   "exact_count": 1,
+   "json_ok": true,
+   "sec": 27.46
+  },
+  {
+   "page_id": "b4-source-9a639fc95b02-p06",
+   "subject": "biology",
+   "gold_q": 2,
+   "pred_q": 2,
+   "abs_err": 0,
+   "exact_count": 1,
+   "json_ok": true,
+   "sec": 11.31
+  },
+  {
+   "page_id": "b3-8f3f45d7abfa-p02",
+   "subject": "physics",
+   "gold_q": 5,
+   "pred_q": 0,
+   "abs_err": 5,
+   "exact_count": 0,
+   "json_ok": false,
+   "sec": 105.25
+  },
+  {
+   "page_id": "b5-source-6a331dda35c5-p03",
+   "subject": "history",
+   "gold_q": 3,
+   "pred_q": 3,
+   "abs_err": 0,
+   "exact_count": 1,
+   "json_ok": true,
+   "sec": 36.82
+  },
+  {
+   "page_id": "b4-source-9a639fc95b02-p05",
+   "subject": "biology",
+   "gold_q": 2,
+   "pred_q": 2,
+   "abs_err": 0,
+   "exact_count": 1,
+   "json_ok": true,
+   "sec": 9.66
+  },
+  {
+   "page_id": "b3-06a2d1c4864c-p06",
+   "subject": "physics",
+   "gold_q": 4,
+   "pred_q": 3,
+   "abs_err": 1,
+   "exact_count": 0,
+   "json_ok": true,
+   "sec": 16.08
+  },
+  {
+   "page_id": "b4-source-7f59b1f842e7-p04",
+   "subject": "chemistry",
+   "gold_q": 2,
+   "pred_q": 2,
+   "abs_err": 0,
+   "exact_count": 1,
+   "json_ok": true,
+   "sec": 6.87
+  }
+ ]
+}

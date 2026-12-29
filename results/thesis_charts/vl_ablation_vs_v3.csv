@@ -1,0 +1,4 @@
+﻿method,method_label,split,docs,pos_docs,neg_docs,gold_q,pred_q,matched_q,recall,precision,f1,type_acc,stem_exact,opts_exact,comp_sub_ok,code_ok,ans_acc,ans_avg_sim,halluc_rate,neg_fpr,strict_json,json_valid,sec_per_doc,source,note
+qwen35_0.8b_vl_e2e,原版 Qwen3.5-0.8B 视觉端到端（消融）,test_real_ocr,,,,,,,,,,,,,,,,,,,,0.6,,v2/results/res_vl_ccace.json,取自 res_vl_ccace.json（hint=summary；label=）
+v2_ocr_text,Qwen3.5-0.8B 全参 SFT (v2) · OCR 纯文本主路径,test_real_ocr,100,100,0,808,769,767,0.9493,0.9974,0.9727,1.0,0.9307,0.8337,0.9429,0.9348,0.9316,0.9313,0.0,,0.95,0.95,18.97,<KE_LAB_ROOT>/v2/results/res_v2_test_real_ocr.json,VL 未提供逐条 idx，取完整 test_real_ocr 结果
+v3_ocr_text,SFT + RLVR/GRPO 80步 (v3) · OCR 纯文本主路径,test_real_ocr,100,100,0,808,789,786,0.9728,0.9962,0.9843,1.0,0.9493,0.8717,0.8857,0.9348,0.965,0.9672,0.0,,0.97,0.98,6.26,<KE_LAB_ROOT>/v3/results/res_v3_test_real_ocr.json,VL 未提供逐条 idx，取完整 test_real_ocr 结果

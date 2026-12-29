@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KE-Parser v3 Output",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["no", "type", "stem", "options", "sub_questions", "answer", "explanation"],
+    "properties": {
+      "no": {"type": "integer"},
+      "type": {
+        "type": "string",
+        "enum": [
+          "single_choice",
+          "multi_choice",
+          "true_false",
+          "fill_blank",
+          "short_answer",
+          "composite",
+          "coding"
+        ]
+      },
+      "stem": {"type": "string"},
+      "options": {
+        "type": "object",
+        "additionalProperties": {"type": "string"}
+      },
+      "sub_questions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["sub_no", "stem", "answer"],
+          "properties": {
+            "sub_no": {"type": "string"},
+            "stem": {"type": "string"},
+            "answer": {"type": "string"}
+          }
+        }
+      },
+      "answer": {"type": "string"},
+      "explanation": {"type": "string"}
+    }
+  }
+}

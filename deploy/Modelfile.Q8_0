@@ -1,0 +1,32 @@
+FROM ./ke-parser-v3-qwen35-0.8b-Q8_0.gguf
+
+# Qwen3.5 对话模板（显式关闭 thinking，与 v2/v3 训练及评测 100% 对齐）
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{- range .Messages }}{{- if eq .Role "user" }}<|im_start|>user
+{{ .Content }}<|im_end|>
+{{ else if eq .Role "assistant" }}<|im_start|>assistant
+{{ .Content }}<|im_end|>
+{{ end }}{{- end }}<|im_start|>assistant
+<think>
+
+</think>
+
+"""
+
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"
+PARAMETER temperature 0
+PARAMETER top_p 1
+PARAMETER num_ctx 8192
+
+SYSTEM """你是高精度试卷与学习资料结构化解析器。将输入的文档文本解析为严格合法的 JSON 数组；若输入为教材正文、技术讲义、实验指导书、README、教学大纲、目录或空白答题卡等非试题内容，必须严格输出空数组 []。
+每道题必须包含且仅包含以下字段：
+- no: 整数题号（按出现顺序从 1 递增或沿用原题号）
+- type: 题型，七选一："single_choice"|"multi_choice"|"true_false"|"fill_blank"|"short_answer"|"composite"|"coding"
+- stem: 完整题干文本（剔除题号前缀、页眉页脚、页码与答案；代码题保留缩进与代码块）
+- options: 选择题为 {"A":"...","B":"..."} 映射；非选择题为 {}
+- sub_questions: 仅 composite（带子问综合大题）为 [{"sub_no":"(1)","stem":"...","answer":"..."}]；其余为 []
+- answer: 原文标准答案（多选如 "ACD"，判断统一 "对" 或 "错"，无答案必须为 ""，严禁编造）
+- explanation: 原文解析文本（无解析则为 ""）
+忽略页眉、页脚、页码、标题、考生须知与分值说明；答案与解析不要混入题干。只输出 JSON，不要输出任何额外文字或 Markdown 代码围栏。"""

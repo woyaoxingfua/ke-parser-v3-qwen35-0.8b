@@ -1,0 +1,87 @@
+# ============================================================
+# KE-Parser v3 仓库 .gitignore
+# 说明：只忽略本地缓存、大权重、打包临时文件与第三方原始数据；
+#       已发布的 results/、assets/、examples/、deploy/ 资产必须保留。
+# ============================================================
+
+# ---------- Python 缓存 / 虚拟环境 ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- 模型大权重（不入库，通过 Release / Hugging Face 分发） ----------
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.msgpack
+checkpoint-*/
+runs/
+
+# ---------- 打包 / 临时文件 ----------
+*.zip
+*.tar*
+*.7z
+*.rar
+_stage/
+*.log.tmp
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# 日志默认忽略，但已发布的部署日志需要保留
+*.log
+!results/logs/*.log
+
+# ---------- IDE / 操作系统垃圾 ----------
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+desktop.ini
+
+# ---------- 环境变量 / 密钥 ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- 原始第三方数据集（尊重原协议，不重新分发） ----------
+data/*.jsonl
+data/*.parquet
+data/*.csv
+data/raw/
+!examples/*
+
+# ---------- 显式保留（防止被上方规则误伤） ----------
+!results/eval_json/*.json
+!results/thesis_charts/*.csv
+!assets/**
+!deploy/Modelfile.*
+!deploy/SHA256SUMS.txt

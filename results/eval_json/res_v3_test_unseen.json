@@ -1,0 +1,9819 @@
+{
+ "summary": {
+  "label": "test_unseen",
+  "docs": 150,
+  "pos_docs": 150,
+  "neg_docs": 0,
+  "gold_q": 1209,
+  "pred_q": 1164,
+  "matched_q": 1154,
+  "recall": 0.9545,
+  "precision": 0.9914,
+  "f1": 0.9726,
+  "type_acc": 0.9957,
+  "stem_exact": 0.9446,
+  "opts_exact": 0.9367,
+  "comp_sub_ok": 0.8429,
+  "code_ok": 0.9608,
+  "ans_acc": 0.9123,
+  "ans_avg_sim": 0.9157,
+  "halluc_rate": 0.0025,
+  "neg_fpr": null,
+  "strict_json_rate": 0.96,
+  "json_valid_rate": 0.96,
+  "total_sec": 791.87,
+  "sec_per_doc": 5.28,
+  "by_type": {
+   "single_choice": {
+    "gold": 596,
+    "pred": 577,
+    "matched": 574,
+    "recall": 0.9631,
+    "precision": 0.9948,
+    "ans_acc": 0.9107
+   },
+   "multi_choice": {
+    "gold": 99,
+    "pred": 99,
+    "matched": 99,
+    "recall": 1.0,
+    "precision": 1.0,
+    "ans_acc": 0.9839
+   },
+   "true_false": {
+    "gold": 162,
+    "pred": 156,
+    "matched": 157,
+    "recall": 0.9691,
+    "precision": 1.0064,
+    "ans_acc": 0.9417
+   },
+   "fill_blank": {
+    "gold": 131,
+    "pred": 119,
+    "matched": 118,
+    "recall": 0.9008,
+    "precision": 0.9916,
+    "ans_acc": 0.8876
+   },
+   "short_answer": {
+    "gold": 100,
+    "pred": 99,
+    "matched": 95,
+    "recall": 0.95,
+    "precision": 0.9596,
+    "ans_acc": 0.9437
+   },
+   "composite": {
+    "gold": 70,
+    "pred": 64,
+    "matched": 62,
+    "recall": 0.8857,
+    "precision": 0.9688,
+    "ans_acc": 0.8
+   },
+   "coding": {
+    "gold": 51,
+    "pred": 50,
+    "matched": 49,
+    "recall": 0.9608,
+    "precision": 0.98,
+    "ans_acc": 0.8649
+   }
+  }
+ },
+ "details": [
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 6,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 40,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "true_false": 2,
+     "fill_blank": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 2,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 5,
+   "halluc_cnt": 0,
+   "by_type": {
+    "true_false": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 102,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "tf_fill",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "true_false": 4,
+     "fill_blank": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 5,
+   "halluc_cnt": 0,
+   "by_type": {
+    "true_false": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 11,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "tf_fill",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "true_false": 4,
+     "fill_blank": 4
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 4,
+   "ans_ok": 4,
+   "ans_sim_sum": 4.0,
+   "noans_gold": 6,
+   "halluc_cnt": 0,
+   "by_type": {
+    "true_false": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 55,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "tf_fill",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "true_false": 5,
+     "fill_blank": 5
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 4,
+   "pred": 4,
+   "matched": 4,
+   "type_ok": 4,
+   "stem_ok": 4,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 3,
+   "comp_sub_ok": 3,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 4,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 19,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "composite": 3,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 1,
+   "ans_ok": 1,
+   "ans_sim_sum": 1.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 119,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "tf_fill",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "true_false": 3,
+     "fill_blank": 5
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 3,
+   "matched": 3,
+   "type_ok": 3,
+   "stem_ok": 3,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 2,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 3,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 142,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "composite": 2,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 8,
+   "ans_sim_sum": 7.9950248756218905,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    }
+   },
+   "idx": 73,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "tf_fill",
+    "cols": 2,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "true_false": 3,
+     "fill_blank": 5
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 7,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 7,
+     "pred": 7,
+     "matched": 7,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 132,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 7
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 3,
+   "matched": 3,
+   "type_ok": 3,
+   "stem_ok": 3,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 3,
+   "comp_sub_ok": 3,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 3,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 128,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "composite": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 8,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 110,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 2,
+     "true_false": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 8,
+   "ans_sim_sum": 8.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 6
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 78,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": false,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "true_false": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 2,
+   "pred": 2,
+   "matched": 2,
+   "type_ok": 2,
+   "stem_ok": 2,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 1,
+   "ans_ok": 1,
+   "ans_sim_sum": 1.0,
+   "noans_gold": 1,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 81,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "composite": 1,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "true_false": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "fill_blank": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    }
+   },
+   "idx": 26,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "tf_fill",
+    "cols": 2,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "true_false": 4,
+     "fill_blank": 5
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 0,
+   "matched": 0,
+   "type_ok": 0,
+   "stem_ok": 0,
+   "choice_gold": 4,
+   "opts_ok": 0,
+   "comp_gold": 1,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 3,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 2,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 1,
+     "ans_ok": 0
+    }
+   },
+   "idx": 21,
+   "strict_json_ok": false,
+   "json_ok": false,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "fill_blank": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 129,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "true_false": 3,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 5,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 4,
+   "halluc_cnt": 0,
+   "by_type": {
+    "true_false": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "fill_blank": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 63,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "tf_fill",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "true_false": 5,
+     "fill_blank": 4
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 6,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 122,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "true_false": 2,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 9,
+   "type_ok": 8,
+   "stem_ok": 9,
+   "choice_gold": 6,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 2,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 8,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 4,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 147,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 1,
+     "true_false": 4
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 8,
+   "opts_ok": 8,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 10,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 61,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 2,
+     "fill_blank": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 7,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 7,
+     "pred": 7,
+     "matched": 7,
+     "ans_gold": 7,
+     "ans_ok": 7
+    }
+   },
+   "idx": 96,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 2,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 7
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 5,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 8,
+   "ans_sim_sum": 8.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 107,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 2,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 2,
+     "true_false": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 4,
+   "ans_ok": 4,
+   "ans_sim_sum": 4.0,
+   "noans_gold": 4,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 74,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "true_false": 3,
+     "fill_blank": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 12,
+   "matched": 12,
+   "type_ok": 12,
+   "stem_ok": 12,
+   "choice_gold": 8,
+   "opts_ok": 8,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 5,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 103,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 3,
+     "true_false": 2,
+     "fill_blank": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 0,
+   "matched": 0,
+   "type_ok": 0,
+   "stem_ok": 0,
+   "choice_gold": 3,
+   "opts_ok": 0,
+   "comp_gold": 1,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 6,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 3,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 2,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 1,
+     "ans_ok": 0
+    }
+   },
+   "idx": 124,
+   "strict_json_ok": false,
+   "json_ok": false,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "true_false": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 9,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 28,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 2,
+     "short_answer": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 10,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 90,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "true_false": 3,
+     "fill_blank": 1,
+     "short_answer": 1,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 2,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 4,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 41,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "true_false": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 2,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 34,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 1,
+     "fill_blank": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 5,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 148,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 1,
+     "short_answer": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 1,
+   "ans_ok": 1,
+   "ans_sim_sum": 1.0,
+   "noans_gold": 5,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 85,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "true_false": 1,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 5,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 38,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "true_false": 3,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 7,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 8,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 126,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 3,
+     "true_false": 4
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 3,
+   "matched": 3,
+   "type_ok": 3,
+   "stem_ok": 3,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 3,
+   "comp_sub_ok": 3,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 2.9583333333333335,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 58,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": false,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "composite": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 9,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 140,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "true_false": 2,
+     "fill_blank": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 8,
+   "ans_sim_sum": 8.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 6
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 7,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 6,
+   "ans_ok": 6,
+   "ans_sim_sum": 5.957805907172996,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 43,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "true_false": 2,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 12,
+   "matched": 12,
+   "type_ok": 12,
+   "stem_ok": 12,
+   "choice_gold": 9,
+   "opts_ok": 9,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 12,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 72,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 3,
+     "short_answer": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 8,
+   "ans_sim_sum": 8.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 49,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 1,
+     "true_false": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 8,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 1,
+   "ans_ok": 1,
+   "ans_sim_sum": 1.0,
+   "noans_gold": 8,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 115,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "true_false": 2,
+     "fill_blank": 2,
+     "short_answer": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 5,
+   "matched": 4,
+   "type_ok": 4,
+   "stem_ok": 4,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 2
+    },
+    "fill_blank": {
+     "gold": 5,
+     "pred": 2,
+     "matched": 1,
+     "ans_gold": 5,
+     "ans_ok": 0
+    }
+   },
+   "idx": 116,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "tf_fill",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "true_false": 3,
+     "fill_blank": 5
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 10,
+   "opts_ok": 10,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 10,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 10,
+     "pred": 10,
+     "matched": 10,
+     "ans_gold": 10,
+     "ans_ok": 2
+    }
+   },
+   "idx": 6,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 10
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 9,
+   "opts_ok": 9,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 9,
+     "pred": 9,
+     "matched": 9,
+     "ans_gold": 9,
+     "ans_ok": 9
+    }
+   },
+   "idx": 42,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 9
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 9,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 98,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "fill_blank": 2,
+     "short_answer": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "true_false": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "fill_blank": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    }
+   },
+   "idx": 94,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "tf_fill",
+    "cols": 2,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "true_false": 5,
+     "fill_blank": 4
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 4,
+   "ans_ok": 4,
+   "ans_sim_sum": 4.0,
+   "noans_gold": 3,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 25,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "true_false": 3,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 4,
+   "ans_ok": 4,
+   "ans_sim_sum": 4.0,
+   "noans_gold": 6,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 146,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 3,
+     "true_false": 3,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 7,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 7,
+     "pred": 7,
+     "matched": 7,
+     "ans_gold": 7,
+     "ans_ok": 7
+    }
+   },
+   "idx": 104,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 2,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 7
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 7,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 112,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 2,
+     "true_false": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 8,
+   "ans_sim_sum": 8.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 5
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 136,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "true_false": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 0,
+   "matched": 0,
+   "type_ok": 0,
+   "stem_ok": 0,
+   "choice_gold": 6,
+   "opts_ok": 0,
+   "comp_gold": 1,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 2,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 1,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 1,
+     "ans_ok": 0
+    }
+   },
+   "idx": 84,
+   "strict_json_ok": false,
+   "json_ok": false,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 6,
+     "fill_blank": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 18,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "true_false": 2,
+     "fill_blank": 1,
+     "short_answer": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 7,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 7,
+     "pred": 7,
+     "matched": 7,
+     "ans_gold": 7,
+     "ans_ok": 7
+    }
+   },
+   "idx": 33,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 7
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 5,
+   "pred": 0,
+   "matched": 0,
+   "type_ok": 0,
+   "stem_ok": 0,
+   "choice_gold": 3,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 0,
+   "ans_gold": 5,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 3,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 1,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 1,
+     "ans_ok": 0
+    }
+   },
+   "idx": 80,
+   "strict_json_ok": false,
+   "json_ok": false,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "fill_blank": 1,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 6,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 35,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "fill_blank": 1,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 7,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 95,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 3,
+     "fill_blank": 2,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 4,
+   "opts_ok": 3,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 113,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 1,
+     "true_false": 1,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 8,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 11,
+   "ans_ok": 11,
+   "ans_sim_sum": 11.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 30,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 3,
+     "true_false": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 9,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 31,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 1,
+     "fill_blank": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 10,
+   "ans_ok": 10,
+   "ans_sim_sum": 10.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 149,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 1,
+     "true_false": 3,
+     "short_answer": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 3,
+   "matched": 3,
+   "type_ok": 3,
+   "stem_ok": 3,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 3,
+   "comp_sub_ok": 2,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 145,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "composite": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 5,
+   "pred": 5,
+   "matched": 5,
+   "type_ok": 5,
+   "stem_ok": 5,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 5,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 82,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "fill_blank": 1,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 9,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 67,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "true_false": 2,
+     "short_answer": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 6,
+   "ans_ok": 6,
+   "ans_sim_sum": 6.0,
+   "noans_gold": 3,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 52,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "short_answer": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 12,
+   "matched": 12,
+   "type_ok": 12,
+   "stem_ok": 12,
+   "choice_gold": 7,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 5,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 144,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 1,
+     "true_false": 2,
+     "fill_blank": 1,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 3,
+   "matched": 3,
+   "type_ok": 3,
+   "stem_ok": 3,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 2,
+   "comp_sub_ok": 2,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 2.9759235898360066,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 71,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "composite": 2,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 11,
+   "ans_ok": 11,
+   "ans_sim_sum": 10.986486486486486,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 105,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 1,
+     "true_false": 3,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 10,
+   "opts_ok": 10,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 10,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 10,
+     "pred": 10,
+     "matched": 10,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 51,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 10
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 6,
+   "ans_ok": 6,
+   "ans_sim_sum": 5.957805907172996,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 20,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 12,
+   "matched": 12,
+   "type_ok": 12,
+   "stem_ok": 12,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 12,
+   "ans_ok": 12,
+   "ans_sim_sum": 12.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 79,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 1,
+     "true_false": 2,
+     "fill_blank": 3,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 10,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 36,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "true_false": 1,
+     "fill_blank": 1,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 2,
+   "ans_ok": 2,
+   "ans_sim_sum": 1.8031496062992125,
+   "noans_gold": 6,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 29,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "fill_blank": 1,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 6
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 39,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "true_false": 2,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 0,
+   "matched": 0,
+   "type_ok": 0,
+   "stem_ok": 0,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 2,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 2,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 1,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 2,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 2,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 135,
+   "strict_json_ok": false,
+   "json_ok": false,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "composite": 2,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 77,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 9,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 23,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "fill_blank": 1,
+     "short_answer": 2,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 7,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 8,
+   "ans_sim_sum": 8.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 2,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 3,
+     "fill_blank": 1,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 6,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 1,
+     "ans_gold": 2,
+     "ans_ok": 1
+    }
+   },
+   "idx": 86,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "fill_blank": 2,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 2,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 6,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 108,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "short_answer": 3,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 11,
+   "opts_ok": 11,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 11,
+   "ans_ok": 11,
+   "ans_sim_sum": 11.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 11,
+     "pred": 11,
+     "matched": 11,
+     "ans_gold": 11,
+     "ans_ok": 11
+    }
+   },
+   "idx": 50,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 11
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 6,
+   "opts_ok": 5,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 6.9864498644986455,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 16,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 5,
+   "pred": 5,
+   "matched": 5,
+   "type_ok": 5,
+   "stem_ok": 5,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 3,
+   "comp_sub_ok": 3,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 2,
+   "ans_ok": 2,
+   "ans_sim_sum": 1.9927007299270074,
+   "noans_gold": 3,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 130,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "composite": 3,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 2,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 12,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "fill_blank": 3,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 8,
+   "ans_sim_sum": 8.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 131,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 1,
+     "true_false": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 99,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "fill_blank": 1,
+     "short_answer": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 12,
+   "matched": 12,
+   "type_ok": 12,
+   "stem_ok": 12,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 5,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 22,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "true_false": 3,
+     "fill_blank": 3,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 2,
+   "pred": 2,
+   "matched": 2,
+   "type_ok": 2,
+   "stem_ok": 2,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 2,
+   "code_ok": 2,
+   "ans_gold": 2,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "coding": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 24,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "coding_lab",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "coding": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 7,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 10,
+   "ans_ok": 10,
+   "ans_sim_sum": 10.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 54,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 2,
+     "true_false": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 87,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "short_answer": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 3,
+   "matched": 3,
+   "type_ok": 3,
+   "stem_ok": 3,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 3,
+   "code_ok": 3,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 3,
+   "halluc_cnt": 0,
+   "by_type": {
+    "coding": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 60,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "coding_lab",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "coding": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 2,
+   "pred": 2,
+   "matched": 2,
+   "type_ok": 2,
+   "stem_ok": 2,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 2,
+   "code_ok": 2,
+   "ans_gold": 2,
+   "ans_ok": 1,
+   "ans_sim_sum": 1.356687898089172,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "coding": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 1
+    }
+   },
+   "idx": 127,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "coding_lab",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "coding": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 12,
+   "matched": 12,
+   "type_ok": 12,
+   "stem_ok": 12,
+   "choice_gold": 8,
+   "opts_ok": 8,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 12,
+   "ans_ok": 12,
+   "ans_sim_sum": 12.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 6
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    }
+   },
+   "idx": 134,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 2,
+     "true_false": 4
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 6
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 65,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "fill_blank": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 5,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 6,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 114,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "fill_blank": 3,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 9,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 45,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "true_false": 2,
+     "fill_blank": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 12,
+   "matched": 12,
+   "type_ok": 12,
+   "stem_ok": 12,
+   "choice_gold": 8,
+   "opts_ok": 8,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 9,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 56,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 2,
+     "true_false": 1,
+     "short_answer": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 8,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.719794344473008,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 0
+    }
+   },
+   "idx": 15,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 5,
+     "true_false": 2,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 5,
+   "pred": 0,
+   "matched": 0,
+   "type_ok": 0,
+   "stem_ok": 0,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 3,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 5,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 3,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 3,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 2,
+     "ans_ok": 0
+    }
+   },
+   "idx": 17,
+   "strict_json_ok": false,
+   "json_ok": false,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "composite": 3,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 141,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "fill_blank": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 2,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 5,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 66,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 1,
+     "short_answer": 2,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 5,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 118,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "short_answer": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 6,
+   "ans_ok": 6,
+   "ans_sim_sum": 5.99672131147541,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 53,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 7,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 5,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 8,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 1,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 1,
+     "true_false": 2,
+     "fill_blank": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 8,
+   "opts_ok": 8,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 10,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 143,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 2,
+     "fill_blank": 1,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 106,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 1,
+     "true_false": 3,
+     "fill_blank": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 6,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 6,
+   "ans_sim_sum": 6.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 3,
+     "ans_gold": 4,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 0,
+     "ans_gold": 1,
+     "ans_ok": 0
+    }
+   },
+   "idx": 5,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 2,
+     "true_false": 1,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 5,
+   "pred": 5,
+   "matched": 5,
+   "type_ok": 5,
+   "stem_ok": 5,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 5,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 57,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "tail_grouped_exp",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "short_answer": 1,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 8,
+   "ans_ok": 8,
+   "ans_sim_sum": 7.9958677685950414,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 93,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "fill_blank": 2,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 6,
+   "ans_ok": 5,
+   "ans_sim_sum": 4.997590361445783,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 138,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 1,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 8,
+   "stem_ok": 10,
+   "choice_gold": 8,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 5,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 7,
+   "halluc_cnt": 1,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 0,
+     "pred": 2,
+     "matched": 0,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 4,
+     "pred": 0,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 1
+    }
+   },
+   "idx": 68,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "obj_mix",
+    "cols": 2,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 2,
+     "true_false": 4
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 5,
+   "opts_ok": 4,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 11,
+   "ans_ok": 11,
+   "ans_sim_sum": 11.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 0,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 2,
+     "true_false": 3,
+     "short_answer": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 12,
+   "matched": 12,
+   "type_ok": 12,
+   "stem_ok": 12,
+   "choice_gold": 12,
+   "opts_ok": 12,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 12,
+   "ans_ok": 12,
+   "ans_sim_sum": 12.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 12,
+     "pred": 12,
+     "matched": 12,
+     "ans_gold": 12,
+     "ans_ok": 12
+    }
+   },
+   "idx": 3,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 4,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 12
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 4,
+   "pred": 4,
+   "matched": 4,
+   "type_ok": 4,
+   "stem_ok": 4,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 4,
+   "comp_sub_ok": 4,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 4,
+   "ans_ok": 4,
+   "ans_sim_sum": 3.913875598086124,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    }
+   },
+   "idx": 70,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "composite": 4
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 7,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 1,
+   "ans_ok": 1,
+   "ans_sim_sum": 1.0,
+   "noans_gold": 7,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 117,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 3,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 8.986449864498645,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 27,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 2,
+     "true_false": 1,
+     "short_answer": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 5,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 4,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 133,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 5,
+     "fill_blank": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 10,
+   "opts_ok": 10,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 10,
+   "ans_ok": 10,
+   "ans_sim_sum": 10.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 10,
+     "pred": 10,
+     "matched": 10,
+     "ans_gold": 10,
+     "ans_ok": 10
+    }
+   },
+   "idx": 111,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 10
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 10,
+   "ans_ok": 10,
+   "ans_sim_sum": 10.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 14,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 1,
+     "true_false": 1,
+     "fill_blank": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 3,
+   "matched": 3,
+   "type_ok": 3,
+   "stem_ok": 3,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 3,
+   "code_ok": 3,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "coding": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 32,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "coding_lab",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "coding": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 10,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 4,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 3,
+     "fill_blank": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 7,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 125,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "short_answer": 1,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 9,
+   "choice_gold": 6,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 10,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.76388888888889,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 6
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 0
+    }
+   },
+   "idx": 59,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "true_false": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 4,
+   "pred": 4,
+   "matched": 4,
+   "type_ok": 4,
+   "stem_ok": 4,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 3,
+   "comp_sub_ok": 3,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 4,
+   "ans_ok": 4,
+   "ans_sim_sum": 4.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "composite": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 64,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "big_composite",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "composite": 3,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 6,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 6,
+   "ans_ok": 6,
+   "ans_sim_sum": 5.9937106918239,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 123,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 1,
+     "true_false": 1,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 139,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "fill_blank": 3,
+     "short_answer": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 7,
+   "opts_ok": 7,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 11,
+   "ans_ok": 10,
+   "ans_sim_sum": 10.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 62,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": false,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 1,
+     "true_false": 3,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 6,
+   "pred": 6,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 5,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 6,
+   "ans_ok": 6,
+   "ans_sim_sum": 6.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 9,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 4,
+   "opts_ok": 4,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 75,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "（{n}）",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 1,
+     "short_answer": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 11,
+   "ans_ok": 11,
+   "ans_sim_sum": 11.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 137,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 1,
+     "fill_blank": 3,
+     "short_answer": 2,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 5,
+   "type_ok": 5,
+   "stem_ok": 5,
+   "choice_gold": 6,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 0,
+   "ans_gold": 3,
+   "ans_ok": 2,
+   "ans_sim_sum": 2.0,
+   "noans_gold": 4,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 2,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 0,
+     "ans_gold": 1,
+     "ans_ok": 0
+    }
+   },
+   "idx": 109,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "partial_answers",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 8,
+   "ans_sim_sum": 7.957805907172996,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 37,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 4,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 2,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 3,
+   "matched": 3,
+   "type_ok": 3,
+   "stem_ok": 3,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 3,
+   "code_ok": 3,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 2.9717514124293785,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "coding": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 44,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "coding_lab",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "tail_grouped_exp",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "coding": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 10,
+   "ans_ok": 10,
+   "ans_sim_sum": 10.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 76,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": false,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 5,
+     "true_false": 1,
+     "fill_blank": 2,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 11,
+   "ans_ok": 11,
+   "ans_sim_sum": 11.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "true_false": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 47,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": false,
+    "pages": 4,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 5,
+     "true_false": 3,
+     "short_answer": 1,
+     "coding": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 12,
+   "pred": 12,
+   "matched": 12,
+   "type_ok": 12,
+   "stem_ok": 12,
+   "choice_gold": 12,
+   "opts_ok": 12,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 12,
+   "ans_ok": 12,
+   "ans_sim_sum": 12.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 12,
+     "pred": 12,
+     "matched": 12,
+     "ans_gold": 12,
+     "ans_ok": 12
+    }
+   },
+   "idx": 91,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 4,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 12
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 7,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 92,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 6,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 13,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "例{n}",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 3,
+     "fill_blank": 1,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 9,
+   "choice_gold": 4,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 4,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 1,
+     "true_false": 1,
+     "short_answer": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 3,
+   "pred": 3,
+   "matched": 3,
+   "type_ok": 3,
+   "stem_ok": 3,
+   "choice_gold": 0,
+   "opts_ok": 0,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 3,
+   "code_ok": 3,
+   "ans_gold": 3,
+   "ans_ok": 3,
+   "ans_sim_sum": 3.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "coding": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 69,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "coding_lab",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "coding": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 9,
+   "pred": 9,
+   "matched": 9,
+   "type_ok": 9,
+   "stem_ok": 8,
+   "choice_gold": 6,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 9,
+   "ans_ok": 9,
+   "ans_sim_sum": 9.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 88,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "tail_table",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "multi_choice": 3,
+     "true_false": 2,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 8,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 10,
+   "ans_ok": 10,
+   "ans_sim_sum": 10.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    }
+   },
+   "idx": 121,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "inline",
+    "ans_mode": "tail_grouped_exp",
+    "hf": false,
+    "pages": 4,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 3,
+     "fill_blank": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 7,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 1,
+   "comp_sub_ok": 1,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 5,
+   "ans_sim_sum": 5.75,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 4
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "composite": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 0
+    }
+   },
+   "idx": 101,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "short_answer": 1,
+     "composite": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 6,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 10,
+   "ans_ok": 8,
+   "ans_sim_sum": 8.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "ans_gold": 6,
+     "ans_ok": 4
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 83,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "例{n}",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "fill_blank": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 7,
+   "pred": 7,
+   "matched": 7,
+   "type_ok": 7,
+   "stem_ok": 6,
+   "choice_gold": 5,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 7,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 120,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "（{n}）",
+    "opt": "[{k}]",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 1,
+     "short_answer": 1,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 11,
+   "matched": 11,
+   "type_ok": 11,
+   "stem_ok": 11,
+   "choice_gold": 11,
+   "opts_ok": 11,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 0,
+   "ans_ok": 0,
+   "ans_sim_sum": 0.0,
+   "noans_gold": 11,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 11,
+     "pred": 11,
+     "matched": 11,
+     "ans_gold": 0,
+     "ans_ok": 0
+    }
+   },
+   "idx": 48,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "single_only",
+    "cols": 1,
+    "num": "{n}:",
+    "opt": "（{k}）",
+    "opt_layout": "vertical",
+    "ans_mode": "none",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 11
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 8,
+   "pred": 8,
+   "matched": 8,
+   "type_ok": 8,
+   "stem_ok": 8,
+   "choice_gold": 3,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 8,
+   "ans_ok": 7,
+   "ans_sim_sum": 7.675192173305382,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 1
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    }
+   },
+   "idx": 100,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 3,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 3,
+     "fill_blank": 2,
+     "short_answer": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "plain"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 11,
+   "pred": 7,
+   "matched": 6,
+   "type_ok": 6,
+   "stem_ok": 4,
+   "choice_gold": 6,
+   "opts_ok": 5,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 11,
+   "ans_ok": 6,
+   "ans_sim_sum": 6.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 3,
+     "ans_gold": 4,
+     "ans_ok": 3
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "true_false": {
+     "gold": 2,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 2,
+     "ans_ok": 1
+    },
+    "fill_blank": {
+     "gold": 3,
+     "pred": 0,
+     "matched": 0,
+     "ans_gold": 3,
+     "ans_ok": 0
+    }
+   },
+   "idx": 97,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "（{n}）",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 2,
+     "true_false": 2,
+     "fill_blank": 3
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 6,
+   "opts_ok": 6,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 10,
+   "ans_ok": 10,
+   "ans_sim_sum": 10.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "ans_gold": 4,
+     "ans_ok": 4
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "short_answer": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "ans_gold": 3,
+     "ans_ok": 3
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 46,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "inline",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 5,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 4,
+     "multi_choice": 2,
+     "short_answer": 3,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 10,
+   "type_ok": 10,
+   "stem_ok": 10,
+   "choice_gold": 7,
+   "opts_ok": 7,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 1,
+   "code_ok": 1,
+   "ans_gold": 10,
+   "ans_ok": 10,
+   "ans_sim_sum": 10.0,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "ans_gold": 5,
+     "ans_ok": 5
+    },
+    "multi_choice": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "fill_blank": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "coding": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 1,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 1,
+    "num": "[{n}]",
+    "opt": "{k}:",
+    "opt_layout": "vertical",
+    "ans_mode": "tail_grouped_exp",
+    "hf": true,
+    "pages": 4,
+    "cross_page_forced": true,
+    "types": {
+     "single_choice": 5,
+     "multi_choice": 2,
+     "fill_blank": 2,
+     "coding": 1
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  },
+  {
+   "is_negative": false,
+   "neg_fp": 0,
+   "gold": 10,
+   "pred": 10,
+   "matched": 8,
+   "type_ok": 6,
+   "stem_ok": 7,
+   "choice_gold": 7,
+   "opts_ok": 3,
+   "comp_gold": 0,
+   "comp_sub_ok": 0,
+   "code_gold": 0,
+   "code_ok": 0,
+   "ans_gold": 10,
+   "ans_ok": 3,
+   "ans_sim_sum": 2.991501416430595,
+   "noans_gold": 0,
+   "halluc_cnt": 0,
+   "by_type": {
+    "single_choice": {
+     "gold": 6,
+     "pred": 3,
+     "matched": 4,
+     "ans_gold": 6,
+     "ans_ok": 0
+    },
+    "true_false": {
+     "gold": 1,
+     "pred": 2,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 0
+    },
+    "short_answer": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "ans_gold": 2,
+     "ans_ok": 2
+    },
+    "composite": {
+     "gold": 0,
+     "pred": 2,
+     "matched": 0,
+     "ans_gold": 0,
+     "ans_ok": 0
+    },
+    "multi_choice": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "ans_gold": 1,
+     "ans_ok": 1
+    }
+   },
+   "idx": 89,
+   "strict_json_ok": true,
+   "json_ok": true,
+   "layout": {
+    "is_negative": false,
+    "paper_kind": "mixed",
+    "cols": 2,
+    "num": "[{n}]",
+    "opt": "（{k}）",
+    "opt_layout": "inline",
+    "ans_mode": "prefix_bracket",
+    "hf": true,
+    "pages": 2,
+    "cross_page_forced": false,
+    "types": {
+     "single_choice": 6,
+     "multi_choice": 1,
+     "true_false": 1,
+     "short_answer": 2
+    },
+    "ocr_kind": "digital",
+    "text_mode": "sorted"
+   }
+  }
+ ]
+}
